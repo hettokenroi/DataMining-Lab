@@ -1,0 +1,615 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,1,Graduate,No,Medium,Low,Medium,360,1,Rural,N
+Male,Yes,0,Graduate,Yes,Low,Zero,Low,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,2,Graduate,Yes,High,High,High,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,3+,Graduate,No,Low,Medium,High,360,0,Semiurban,N
+Male,Yes,2,Graduate,No,Medium,Low,High,360,1,Urban,Y
+Male,Yes,1,Graduate,No,High,High,High,360,1,Semiurban,N
+Male,Yes,2,Graduate,No,Medium,Low,Low,360,1,Urban,Y
+Male,Yes,2,Graduate,No,Low,Medium,Low,360,1,Urban,Y
+Male,Yes,2,Graduate,No,Low,High,High,360,1,Urban,Y
+Male,No,0,Graduate,No,Low,High,Medium,360,1,Rural,N
+Male,Yes,2,Graduate,No,Low,Low,Low,120,1,Urban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,No,1,Not Graduate,No,Medium,Zero,Low,240,Unknown,Urban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,0,Urban,N
+Male,Yes,0,Not Graduate,No,High,Zero,Medium,360,1,Rural,N
+Male,Yes,0,Graduate,No,Low,High,Medium,Unknown,1,Urban,Y
+Male,Yes,0,Not Graduate,No,High,Zero,Low,360,0,Urban,N
+Male,Yes,1,Graduate,No,High,High,High,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,Low,Medium,Medium,360,0,Semiurban,N
+Male,Yes,2,Not Graduate,No,Medium,Medium,Medium,360,0,Rural,N
+Male,Yes,1,Graduate,No,Medium,High,High,360,Unknown,Semiurban,N
+Male,Yes,0,Graduate,Yes,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Low,Low,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Low,Zero,Low,360,1,Urban,N
+Female,No,2,Graduate,No,Medium,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,Medium,High,High,360,Unknown,Urban,N
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,N
+Male,No,1,Graduate,Yes,Medium,Zero,Low,360,1,Rural,N
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,No,3+,Graduate,No,High,High,High,360,1,Rural,N
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,Low,Low,Unknown,0,Urban,N
+Female,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Low,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,N
+Male,No,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,Zero,Low,360,Unknown,Urban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,Yes,Medium,Zero,Low,Unknown,1,Urban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,Unknown,1,Urban,Y
+Male,Yes,1,Graduate,No,High,Zero,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Female,Yes,0,Graduate,No,Low,High,Medium,360,0,Urban,N
+Female,No,0,Graduate,No,Medium,Medium,Medium,360,1,Semiurban,Y
+Female,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Low,Zero,Medium,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,N
+Male,Yes,2,Graduate,No,Medium,Zero,Medium,360,1,Urban,N
+Female,Yes,1,Graduate,Yes,High,Zero,High,360,0,Urban,N
+Male,Yes,2,Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Rural,N
+Male,Yes,1,Graduate,No,High,Medium,High,360,1,Urban,Y
+Male,Yes,2,Not Graduate,No,Medium,High,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Urban,Y
+Male,Yes,3+,Graduate,No,Low,Zero,Low,360,1,Urban,Y
+Male,Yes,0,Not Graduate,Yes,Low,High,High,180,0,Rural,N
+Male,Yes,1,Graduate,No,High,Zero,Medium,360,0,Rural,N
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,0,Semiurban,N
+Male,Yes,0,Graduate,No,High,High,High,360,1,Semiurban,N
+Male,No,0,Not Graduate,No,Medium,Medium,Medium,180,0,Urban,N
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,Yes,3+,Not Graduate,Yes,High,Zero,Medium,60,1,Urban,Y
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,0,Semiurban,N
+Male,Yes,0,Graduate,No,Medium,High,High,360,1,Urban,Y
+Male,Yes,2,Not Graduate,Yes,Low,Medium,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,300,1,Semiurban,Y
+Male,Yes,3+,Not Graduate,No,Medium,Zero,Low,Unknown,0,Semiurban,N
+Male,Yes,3+,Graduate,Yes,High,Low,High,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Medium,480,1,Urban,N
+Male,No,0,Graduate,No,Medium,High,High,360,1,Urban,N
+Male,Yes,1,Graduate,Yes,Low,High,Low,360,1,Urban,N
+Male,Yes,3+,Graduate,No,Medium,High,High,300,0,Semiurban,N
+Male,Yes,3+,Not Graduate,Yes,Medium,Medium,Medium,360,Unknown,Semiurban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,1,Graduate,Yes,Low,Zero,Medium,360,1,Semiurban,Y
+Female,Yes,2,Graduate,No,Low,Medium,High,360,1,Urban,N
+Male,Yes,0,Graduate,No,High,Medium,High,360,Unknown,Semiurban,N
+Male,Yes,1,Graduate,No,Medium,Zero,Low,240,1,Urban,Y
+Male,No,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Medium,Low,360,Unknown,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,High,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,High,High,180,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Medium,Low,360,1,Urban,Y
+Male,No,0,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Not Graduate,No,Medium,Zero,Low,120,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,Unknown,Urban,N
+Female,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Medium,Zero,Medium,180,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,High,Medium,180,1,Urban,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Medium,High,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Low,High,360,1,Urban,Y
+Male,Yes,1,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,2,Graduate,No,High,Low,High,360,1,Urban,Y
+Male,No,0,Not Graduate,No,High,Zero,Medium,360,1,Rural,N
+Male,Yes,2,Graduate,No,Medium,High,High,360,0,Urban,N
+Male,Yes,3+,Not Graduate,No,Low,Low,Low,480,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Female,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Medium,High,High,Unknown,0,Rural,N
+Female,No,1,Graduate,Yes,High,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,High,Zero,High,180,1,Rural,Y
+Female,Yes,0,Graduate,No,Medium,Medium,High,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,Low,Low,Low,360,Unknown,Urban,Y
+Male,Yes,0,Graduate,No,High,Medium,High,360,1,Rural,N
+Female,No,0,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Medium,High,360,1,Rural,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Low,High,Medium,360,0,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Medium,Medium,High,360,1,Rural,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,Unknown,Rural,Y
+Male,Yes,3+,Graduate,No,High,Zero,High,360,1,Rural,Y
+Male,No,0,Graduate,No,Medium,Low,Medium,360,1,Rural,Y
+Male,Yes,1,Graduate,Yes,High,High,High,180,0,Urban,N
+Male,Yes,0,Graduate,No,High,Medium,High,360,Unknown,Rural,N
+Male,No,0,Graduate,Yes,High,Zero,High,480,Unknown,Urban,Y
+Male,No,0,Graduate,No,Low,Medium,Low,360,1,Urban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,Yes,Medium,Zero,Low,120,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Low,360,1,Semiurban,Y
+Male,Yes,3+,Graduate,No,Medium,High,High,360,1,Semiurban,N
+Female,Yes,0,Graduate,No,Medium,Zero,Low,360,1,Rural,N
+Male,Yes,2,Graduate,Yes,Medium,High,Low,360,1,Urban,Y
+Male,No,0,Graduate,No,High,Zero,High,360,0,Semiurban,N
+Male,Yes,2,Not Graduate,No,Medium,Low,Medium,360,1,Rural,N
+Male,Yes,2,Graduate,No,High,Medium,High,360,1,Rural,N
+Male,No,0,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,No,0,Graduate,Yes,High,Zero,High,180,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,180,1,Urban,Y
+Female,Yes,0,Graduate,No,Low,High,Low,360,1,Semiurban,Y
+Female,Yes,2,Graduate,No,High,Zero,Low,360,1,Urban,Y
+Male,Yes,1,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Female,No,0,Graduate,No,High,Low,High,360,1,Rural,N
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Medium,360,0,Rural,N
+Male,Yes,0,Graduate,Yes,Low,High,High,360,1,Rural,Y
+Male,No,0,Graduate,No,High,Zero,High,360,1,Urban,N
+Male,Yes,2,Not Graduate,No,Low,Zero,Medium,360,1,Rural,N
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Male,Yes,3+,Graduate,No,High,Zero,High,180,0,Semiurban,Y
+Male,Yes,1,Graduate,No,High,Zero,High,360,Unknown,Rural,Y
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,No,0,Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,High,High,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,1,Urban,N
+Male,Yes,1,Graduate,No,Low,Low,Medium,360,0,Semiurban,N
+Male,Yes,2,Graduate,No,Medium,Low,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,Zero,Low,180,1,Urban,Y
+Male,Yes,0,Graduate,No,Medium,High,High,Unknown,1,Rural,Y
+Female,Yes,0,Graduate,No,Medium,Zero,Medium,360,1,Rural,N
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Rural,Y
+Male,No,0,Graduate,No,Low,Zero,Low,480,0,Semiurban,N
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Rural,Y
+Male,Yes,3+,Graduate,No,High,Zero,High,300,1,Urban,Y
+Male,Yes,3+,Not Graduate,No,Medium,Zero,Low,180,1,Rural,N
+Male,Yes,0,Graduate,No,High,High,High,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,Yes,Medium,Low,Low,360,1,Semiurban,N
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Rural,Y
+Male,Yes,2,Graduate,No,Low,Low,Low,360,1,Rural,Y
+Male,Yes,3+,Graduate,No,High,High,High,360,0,Semiurban,N
+Male,Yes,1,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Not Graduate,No,Low,Low,Low,480,0,Urban,N
+Male,Yes,1,Graduate,No,High,High,High,360,0,Urban,N
+Male,No,0,Graduate,No,Low,High,Low,360,Unknown,Rural,N
+Male,Yes,0,Graduate,No,Medium,Zero,Low,180,1,Semiurban,Y
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Semiurban,N
+Female,Yes,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,Yes,High,High,Medium,360,1,Semiurban,Y
+Male,Yes,1,Graduate,Yes,Low,Zero,Low,300,0,Rural,N
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,Unknown,Rural,Y
+Male,Yes,0,Graduate,Yes,Low,High,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,Zero,High,180,1,Rural,Y
+Male,No,0,Not Graduate,No,High,Zero,Low,360,1,Rural,Y
+Male,No,0,Graduate,No,High,Zero,High,360,1,Semiurban,N
+Male,Yes,0,Not Graduate,No,High,Zero,High,360,1,Urban,N
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Medium,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Low,Medium,High,360,1,Semiurban,N
+Male,No,0,Graduate,No,High,High,High,360,1,Rural,Y
+Female,No,0,Not Graduate,No,Low,Medium,Medium,Unknown,1,Urban,Y
+Female,Yes,0,Graduate,No,Medium,High,Medium,360,Unknown,Semiurban,Y
+Male,No,0,Graduate,Yes,High,Zero,Low,360,1,Urban,N
+Male,Yes,1,Not Graduate,No,Low,Medium,Low,360,1,Semiurban,Y
+Male,No,2,Graduate,No,High,Zero,High,360,0,Semiurban,Y
+Male,Yes,3+,Not Graduate,No,Medium,Zero,Medium,180,1,Urban,N
+Male,Yes,1,Not Graduate,No,Medium,Low,Medium,360,1,Urban,Y
+Male,Yes,2,Not Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Female,No,0,Not Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Medium,Low,360,1,Rural,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,Y
+Male,No,0,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,N
+Female,No,0,Graduate,No,High,Zero,High,360,1,Semiurban,N
+Male,Yes,3+,Graduate,No,Medium,Low,Medium,360,0,Semiurban,N
+Male,Yes,1,Graduate,Yes,High,Zero,High,360,1,Urban,Y
+Male,Yes,3+,Not Graduate,Yes,High,Zero,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,High,Medium,360,1,Urban,Y
+Male,Yes,3+,Not Graduate,No,Medium,Low,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Medium,360,1,Rural,N
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,Zero,Low,360,0,Semiurban,N
+Female,Yes,2,Graduate,No,Medium,Medium,Medium,360,Unknown,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Zero,Low,360,0,Urban,N
+Male,Yes,2,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,High,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Low,High,Unknown,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Zero,High,360,1,Rural,N
+Male,Yes,0,Not Graduate,Yes,Medium,Zero,Medium,360,1,Urban,N
+Male,Yes,2,Graduate,No,High,Low,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Zero,High,480,1,Semiurban,Y
+Male,No,0,Graduate,Yes,High,Zero,High,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Low,Medium,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Zero,Low,180,1,Rural,Y
+Male,No,0,Not Graduate,No,Medium,Medium,Medium,Unknown,1,Rural,Y
+Female,No,0,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,Low,Low,Medium,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,High,Low,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,Unknown,Urban,N
+Female,No,0,Graduate,Yes,Medium,Zero,Medium,360,Unknown,Urban,Y
+Female,No,1,Graduate,No,Medium,Zero,Medium,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,High,Medium,360,1,Rural,Y
+Male,Yes,1,Not Graduate,No,Low,Medium,Medium,180,1,Urban,N
+Male,No,0,Graduate,No,Low,High,High,60,1,Urban,Y
+Male,Yes,2,Graduate,Yes,High,Low,Low,360,1,Rural,Y
+Male,Yes,0,Not Graduate,No,Medium,High,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,Yes,High,High,Medium,180,1,Urban,N
+Male,Yes,2,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,1,Not Graduate,No,High,Zero,Medium,180,1,Urban,Y
+Male,Yes,1,Graduate,No,Low,Medium,Medium,480,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,Low,High,High,360,0,Semiurban,N
+Female,No,2,Graduate,No,Medium,Zero,Medium,360,1,Urban,N
+Male,No,0,Not Graduate,Yes,Low,Medium,Low,360,1,Rural,Y
+Male,Yes,1,Not Graduate,No,Low,High,High,180,1,Semiurban,Y
+Male,No,0,Graduate,Yes,High,Zero,High,360,0,Urban,N
+Female,No,3+,Graduate,No,Low,Zero,High,360,1,Rural,Y
+Male,No,0,Not Graduate,No,High,Zero,Medium,360,0,Rural,N
+Male,Yes,3+,Graduate,No,High,Zero,Low,360,1,Urban,N
+Male,Yes,0,Graduate,No,High,Medium,High,360,1,Rural,N
+Male,Yes,3+,Not Graduate,No,High,Zero,Medium,360,Unknown,Semiurban,N
+Male,Yes,1,Graduate,No,High,High,High,360,Unknown,Urban,Y
+Male,No,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Female,No,1,Graduate,No,Medium,Zero,High,36,1,Semiurban,N
+Female,No,0,Graduate,No,High,Zero,Medium,360,1,Rural,Y
+Male,No,0,Graduate,Yes,High,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Rural,Y
+Male,Yes,2,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,Yes,3+,Graduate,No,Medium,Medium,High,360,0,Urban,Y
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,1,Rural,N
+Female,No,1,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,No,0,Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,High,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Female,Yes,0,Not Graduate,No,Medium,Zero,Medium,360,Unknown,Rural,Y
+Male,No,1,Not Graduate,Yes,Medium,Medium,High,360,0,Urban,N
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Low,Low,180,1,Urban,Y
+Female,No,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Rural,N
+Male,No,0,Graduate,No,Low,High,Low,360,1,Rural,Y
+Female,No,0,Graduate,Yes,Low,Low,Low,300,1,Semiurban,N
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Rural,Y
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,2,Graduate,No,Medium,Zero,Medium,360,0,Semiurban,N
+Male,Yes,2,Graduate,No,Low,Low,Medium,360,1,Urban,Y
+Female,No,0,Graduate,No,High,Zero,Medium,480,0,Urban,N
+Male,Yes,0,Graduate,No,Low,High,High,360,1,Semiurban,Y
+Male,Yes,3+,Graduate,No,Medium,Low,Low,360,1,Urban,Y
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Female,Yes,1,Graduate,No,Medium,Zero,Medium,360,1,Urban,Y
+Female,No,0,Graduate,No,High,Medium,High,480,1,Rural,N
+Male,Yes,1,Graduate,No,Low,High,Medium,360,1,Urban,N
+Male,Yes,0,Not Graduate,No,Low,High,Low,360,0,Urban,N
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,No,High,Zero,Medium,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Low,Medium,Low,360,1,Urban,Y
+Male,No,0,Graduate,No,Medium,Medium,Medium,360,1,Rural,Y
+Male,No,0,Not Graduate,No,Low,Zero,Medium,360,1,Urban,N
+Female,No,0,Graduate,No,Medium,Low,Medium,360,1,Rural,Y
+Female,No,0,Graduate,No,Low,Medium,Low,360,0,Urban,N
+Male,No,0,Graduate,No,High,Zero,High,360,1,Rural,N
+Male,Yes,2,Not Graduate,No,High,Zero,High,360,Unknown,Rural,Y
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,No,0,Not Graduate,No,Low,Medium,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Rural,Y
+Male,Yes,2,Graduate,Yes,High,Zero,Medium,84,Unknown,Rural,Y
+Male,Yes,0,Graduate,No,Low,Medium,High,360,1,Rural,N
+Male,Yes,1,Not Graduate,No,Medium,Low,Low,180,1,Urban,Y
+Male,Yes,2,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,Unknown,Urban,Y
+Female,No,1,Graduate,No,Medium,Zero,Medium,360,Unknown,Semiurban,Y
+Male,Yes,1,Graduate,Yes,High,Zero,High,360,1,Rural,N
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,Yes,3+,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Low,Medium,360,1,Rural,Y
+Female,No,0,Graduate,No,Low,High,Medium,360,Unknown,Rural,Y
+Male,Yes,3+,Graduate,No,High,Zero,High,360,1,Rural,Y
+Male,Yes,1,Graduate,Yes,High,High,High,360,0,Rural,N
+Male,No,0,Graduate,No,High,Zero,Medium,360,0,Rural,Y
+Male,Yes,0,Graduate,Yes,High,Medium,High,360,1,Semiurban,Y
+Female,Yes,0,Graduate,No,Medium,Medium,Low,360,1,Urban,N
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,Y
+Male,No,1,Graduate,No,Medium,Low,Medium,360,1,Urban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,High,180,1,Urban,Y
+Male,Yes,1,Graduate,Yes,High,Medium,High,180,1,Urban,Y
+Male,Yes,0,Graduate,Yes,High,High,Low,Unknown,1,Semiurban,Y
+Male,Yes,1,Graduate,No,High,Low,High,360,1,Rural,Y
+Male,Yes,2,Graduate,Yes,Low,High,High,360,1,Rural,Y
+Female,No,3+,Not Graduate,No,Low,Zero,Medium,360,0,Urban,N
+Female,No,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,3+,Not Graduate,No,Low,Low,High,360,1,Rural,N
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Rural,N
+Male,Yes,1,Not Graduate,No,Medium,Low,High,360,1,Urban,Y
+Male,Yes,3+,Not Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Low,Medium,High,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Medium,High,High,360,0,Rural,N
+Male,Yes,2,Not Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,High,High,360,Unknown,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,High,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,High,High,360,1,Rural,N
+Male,Yes,3+,Graduate,No,Low,Medium,Low,360,1,Rural,Y
+Female,Yes,0,Graduate,Yes,High,Zero,Low,360,0,Rural,N
+Female,Yes,0,Graduate,No,Low,Low,Medium,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Medium,Zero,Medium,180,1,Urban,Y
+Male,Yes,2,Graduate,No,High,High,High,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Medium,Zero,Low,360,1,Urban,N
+Male,Yes,0,Not Graduate,No,Low,Low,Low,480,0,Urban,N
+Male,Yes,3+,Graduate,No,High,High,High,360,1,Semiurban,Y
+Female,No,1,Graduate,No,Medium,Zero,Low,360,1,Semiurban,N
+Male,Yes,2,Graduate,No,High,High,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,High,Low,300,Unknown,Urban,Y
+Male,No,0,Graduate,Yes,High,Zero,Medium,360,1,Rural,Y
+Male,No,0,Not Graduate,No,High,Zero,Medium,360,1,Rural,N
+Male,No,0,Graduate,No,Low,Zero,Low,480,1,Semiurban,N
+Male,No,0,Graduate,No,High,Zero,Medium,Unknown,0,Rural,N
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,High,High,360,1,Rural,N
+Female,No,0,Graduate,Yes,High,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,2,Graduate,Yes,High,High,High,300,1,Rural,Y
+Male,No,1,Graduate,No,Low,Medium,Low,180,0,Urban,N
+Female,No,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Medium,Low,Medium,180,1,Urban,Y
+Male,Yes,3+,Graduate,No,High,High,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,Zero,Medium,360,Unknown,Semiurban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,480,1,Urban,N
+Male,Yes,2,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,High,High,360,1,Semiurban,Y
+Female,No,0,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,No,0,Graduate,Yes,High,Zero,Medium,360,1,Urban,Y
+Male,Yes,2,Graduate,No,Medium,Zero,Low,360,1,Urban,N
+Male,No,1,Graduate,No,Medium,Zero,Medium,180,1,Urban,Y
+Male,No,0,Not Graduate,No,Low,Low,Medium,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,High,Medium,360,0,Urban,N
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Rural,Y
+Male,No,3+,Graduate,No,High,Zero,High,360,1,Rural,Y
+Male,Yes,3+,Graduate,No,High,Zero,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,Unknown,Urban,Y
+Male,Yes,2,Not Graduate,No,Low,Low,Medium,180,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Low,Medium,360,1,Urban,Y
+Male,Yes,2,Graduate,No,Medium,Low,Medium,360,Unknown,Semiurban,Y
+Female,No,0,Graduate,No,Medium,Zero,Low,360,0,Urban,N
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Low,Low,360,1,Rural,Y
+Female,No,0,Graduate,No,Low,Low,Low,360,0,Semiurban,N
+Male,Yes,2,Not Graduate,No,Low,Zero,Low,180,0,Urban,N
+Male,No,0,Not Graduate,No,Low,Zero,Low,300,1,Rural,N
+Male,No,0,Graduate,No,Low,High,Low,360,1,Semiurban,Y
+Female,No,0,Not Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,Yes,High,Zero,High,360,1,Rural,N
+Female,No,0,Graduate,No,Medium,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Female,No,0,Not Graduate,No,Low,Zero,Low,360,1,Rural,Y
+Male,Yes,1,Graduate,No,High,Zero,High,300,0,Semiurban,N
+Male,Yes,3+,Graduate,No,High,Zero,High,360,0,Rural,N
+Female,No,1,Not Graduate,Yes,Medium,Zero,Low,360,1,Semiurban,N
+Male,Yes,0,Graduate,No,High,Zero,High,360,Unknown,Urban,Y
+Male,Yes,0,Not Graduate,No,High,Zero,High,360,0,Rural,N
+Male,Yes,0,Not Graduate,No,Low,Medium,Low,360,1,Rural,Y
+Female,Yes,0,Not Graduate,No,Low,High,High,360,0,Semiurban,N
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,Y
+Female,No,1,Graduate,No,Low,Zero,High,360,1,Urban,N
+Male,Yes,2,Graduate,Yes,Low,High,High,360,1,Urban,N
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Zero,Medium,360,1,Rural,Y
+Female,No,0,Not Graduate,No,Low,Zero,Low,Unknown,0,Urban,N
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Male,Yes,1,Graduate,No,High,Low,Low,Unknown,0,Urban,N
+Male,Yes,0,Graduate,No,High,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Rural,Y
+Female,No,1,Not Graduate,No,Medium,Zero,Low,360,1,Rural,N
+Male,Yes,2,Graduate,No,High,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Rural,Y
+Male,No,0,Not Graduate,No,Low,Zero,Low,180,1,Urban,Y
+Female,No,1,Graduate,Yes,High,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,Zero,Low,360,0,Rural,N
+Male,No,0,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Female,Yes,0,Graduate,No,High,Zero,Medium,240,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,Medium,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Low,Medium,360,1,Urban,Y
+Male,No,0,Graduate,Yes,High,Zero,High,360,0,Urban,N
+Female,Yes,0,Not Graduate,Yes,High,Zero,Medium,360,1,Rural,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Medium,High,360,1,Rural,Y
+Male,No,3+,Not Graduate,No,Medium,Medium,Medium,360,1,Semiurban,Y
+Male,No,1,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,High,High,300,Unknown,Rural,Y
+Male,Yes,1,Graduate,Yes,Medium,Low,Medium,360,1,Rural,Y
+Male,Yes,2,Not Graduate,No,Medium,Zero,Low,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,Low,Low,360,1,Rural,N
+Male,Yes,2,Graduate,No,Medium,Low,Medium,360,0,Rural,N
+Male,No,1,Not Graduate,Yes,Low,Low,High,360,Unknown,Semiurban,N
+Male,Yes,2,Not Graduate,No,Low,Low,Medium,360,0,Rural,N
+Male,Yes,2,Not Graduate,No,Low,Low,Low,300,Unknown,Urban,Y
+Male,Yes,0,Graduate,No,Medium,Low,Medium,360,0,Rural,N
+Male,Yes,0,Graduate,No,Low,Medium,Low,180,0,Rural,Y
+Male,No,0,Graduate,Yes,High,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Zero,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,High,360,1,Urban,N
+Male,No,2,Graduate,No,Medium,Zero,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,1,Semiurban,N
+Male,Yes,0,Graduate,Yes,Low,High,High,360,Unknown,Semiurban,Y
+Male,Yes,3+,Graduate,No,High,Zero,Medium,180,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,Medium,High,360,1,Rural,Y
+Female,No,1,Not Graduate,No,High,Zero,Medium,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,0,Semiurban,N
+Male,No,0,Graduate,No,High,Zero,Medium,360,1,Rural,Y
+Male,Yes,3+,Not Graduate,No,Low,Low,Low,180,0,Urban,N
+Male,Yes,0,Graduate,No,High,Zero,Low,360,1,Semiurban,Y
+Female,Yes,2,Not Graduate,No,Low,High,Low,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Low,360,1,Urban,N
+Male,Yes,1,Graduate,Yes,Medium,Medium,High,360,1,Semiurban,Y
+Male,Yes,1,Not Graduate,No,Low,Low,Medium,180,0,Rural,N
+Male,Yes,3+,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,Yes,Low,Zero,Low,360,Unknown,Urban,Y
+Male,No,2,Graduate,No,High,High,High,360,1,Rural,Y
+Male,Yes,2,Graduate,Yes,High,Low,Medium,360,1,Rural,Y
+Male,Yes,2,Graduate,No,High,Low,High,300,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Medium,Medium,360,0,Semiurban,N
+Male,Yes,1,Graduate,Yes,High,Medium,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Low,Low,Medium,360,1,Urban,N
+Female,No,0,Not Graduate,No,Medium,Zero,High,360,1,Rural,Y
+Male,Yes,3+,Not Graduate,No,Low,Zero,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Low,High,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,1,Not Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,No,2,Graduate,No,Medium,Zero,Low,360,0,Rural,N
+Male,Yes,1,Graduate,No,High,Zero,High,360,1,Urban,N
+Male,Yes,2,Graduate,Yes,Medium,Medium,High,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,N
+Male,No,0,Not Graduate,No,Low,High,Low,360,Unknown,Semiurban,Y
+Male,Yes,1,Not Graduate,No,High,Low,High,360,Unknown,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Zero,Low,360,1,Rural,Y
+Female,No,0,Not Graduate,Yes,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Medium,360,0,Rural,N
+Female,Yes,1,Graduate,No,Medium,Low,Low,84,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,High,Low,12,Unknown,Urban,Y
+Male,Yes,1,Graduate,Yes,Low,Zero,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,High,High,High,360,0,Rural,N
+Female,No,0,Graduate,No,Low,High,Medium,480,1,Rural,Y
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,High,High,360,1,Semiurban,Y
+Male,Yes,1,Not Graduate,No,Medium,High,Medium,360,Unknown,Rural,N
+Male,Yes,0,Not Graduate,No,Medium,Low,Medium,300,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Medium,High,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,High,High,360,Unknown,Urban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,N
+Male,Yes,0,Graduate,Yes,Low,High,High,360,1,Urban,Y
+Female,No,1,Graduate,No,High,Zero,Low,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Low,Low,360,1,Rural,N
+Male,Yes,1,Graduate,No,High,Medium,High,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,Medium,Medium,Medium,360,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,High,Low,180,1,Semiurban,N
+Male,No,0,Graduate,No,High,High,High,360,1,Rural,N
+Male,Yes,3+,Graduate,No,Medium,High,Medium,360,1,Rural,Y
+Female,Yes,2,Graduate,No,Low,Low,Medium,480,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Medium,360,0,Semiurban,N
+Male,No,0,Graduate,No,Medium,Medium,High,360,1,Semiurban,N
+Female,No,0,Not Graduate,No,Medium,Zero,Low,360,1,Rural,N
+Male,Yes,2,Not Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,Yes,3+,Graduate,Yes,High,Low,Low,360,1,Rural,Y
+Male,Yes,2,Graduate,Yes,High,High,High,360,1,Rural,Y
+Male,No,0,Graduate,No,Medium,Medium,Medium,360,1,Semiurban,N
+Male,Yes,2,Graduate,Yes,High,Zero,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,1,Not Graduate,No,High,Low,High,360,0,Semiurban,Y
+Male,No,1,Not Graduate,No,Low,Low,Low,360,1,Semiurban,Y
+Male,No,0,Not Graduate,No,High,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,High,High,360,Unknown,Rural,Y
+Male,Yes,3+,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Male,No,2,Graduate,No,Medium,Zero,Low,360,0,Rural,N
+Male,No,1,Graduate,No,High,Zero,High,360,Unknown,Semiurban,N
+Female,No,0,Not Graduate,Yes,High,Zero,Medium,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,0,Graduate,No,High,High,High,360,1,Urban,Y
+Male,No,2,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,Low,Low,360,1,Rural,N
+Male,Yes,3+,Graduate,No,High,Zero,High,180,1,Rural,Y
+Female,Yes,1,Graduate,No,Medium,High,Medium,180,1,Semiurban,Y
+Female,No,0,Graduate,No,Low,Zero,Low,360,0,Semiurban,N
+Female,No,1,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,1,Not Graduate,No,Low,Medium,Medium,360,1,Urban,Y
+Female,Yes,0,Not Graduate,No,Low,Low,Low,360,Unknown,Semiurban,Y
+Male,Yes,0,Graduate,No,Low,Medium,High,360,1,Rural,Y
+Male,No,0,Not Graduate,No,Medium,Zero,Low,36,1,Semiurban,N
+Male,No,0,Graduate,No,Low,Low,Medium,360,1,Rural,Y
+Female,No,0,Graduate,No,High,Zero,Low,360,0,Semiurban,N
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,1,Rural,Y
+Male,Yes,2,Graduate,Yes,High,Zero,Medium,360,0,Rural,N
+Male,Yes,1,Not Graduate,No,Low,Medium,Medium,360,1,Rural,Y
+Male,Yes,1,Graduate,No,Medium,High,High,360,1,Urban,Y
+Male,Yes,0,Not Graduate,No,Low,Medium,High,360,0,Urban,N
+Male,Yes,0,Graduate,No,Medium,High,Medium,180,0,Rural,N
+Male,Yes,1,Graduate,No,High,Low,Low,360,1,Semiurban,Y
+Female,No,0,Graduate,No,Low,Low,Low,360,Unknown,Urban,Y
+Male,Yes,3+,Graduate,Yes,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,Medium,High,360,1,Semiurban,Y
+Female,Yes,0,Graduate,No,Medium,Medium,High,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Low,Low,360,1,Semiurban,Y
+Female,Yes,1,Graduate,Yes,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,High,Medium,High,360,1,Rural,Y
+Male,No,0,Not Graduate,Yes,High,Zero,Medium,360,1,Semiurban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,0,Urban,N
+Male,Yes,0,Not Graduate,No,Medium,Zero,Medium,360,Unknown,Rural,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Urban,Y
+Male,Yes,3+,Graduate,No,Medium,Medium,Medium,360,0,Rural,N
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Urban,N
+Male,Yes,0,Graduate,No,Low,Medium,Low,360,0,Urban,N
+Male,Yes,1,Graduate,No,Medium,Low,High,360,1,Urban,Y
+Male,Yes,0,Graduate,No,High,Low,High,360,0,Urban,N
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Urban,Y
+Male,Yes,2,Not Graduate,No,High,Low,High,480,1,Semiurban,N
+Male,Yes,3+,Graduate,No,High,Zero,Medium,360,1,Semiurban,N
+Male,Yes,2,Graduate,No,Low,Low,Low,84,1,Urban,Y
+Male,Yes,0,Graduate,No,Low,Medium,Medium,360,0,Semiurban,N
+Male,No,0,Graduate,No,Medium,Medium,Low,360,1,Urban,Y
+Male,Yes,1,Graduate,No,Low,Medium,Low,360,1,Rural,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Urban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Low,High,Low,360,1,Urban,N
+Female,Yes,0,Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,Yes,1,Graduate,No,Low,Zero,Low,360,Unknown,Rural,N
+Male,Yes,1,Graduate,No,Low,Medium,Medium,360,0,Rural,N
+Male,Yes,1,Graduate,No,Medium,High,High,84,1,Rural,N
+Male,Yes,0,Graduate,No,Low,Low,Low,360,1,Urban,Y
+Female,No,0,Not Graduate,No,Low,Zero,Low,360,1,Semiurban,Y
+Male,No,0,Graduate,No,Medium,Zero,Low,360,1,Semiurban,Y
+Male,Yes,2,Graduate,Yes,Low,Zero,Low,360,0,Semiurban,N
+Male,Yes,0,Graduate,No,Low,High,Low,180,1,Semiurban,Y
+Male,Yes,2,Graduate,Yes,High,Zero,High,240,1,Semiurban,N
+Male,No,3+,Graduate,Yes,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Graduate,No,Medium,High,Medium,180,1,Rural,Y
+Male,Yes,0,Graduate,Yes,High,Zero,High,360,1,Urban,Y
+Male,No,0,Not Graduate,No,Medium,Zero,Low,360,1,Rural,Y
+Male,Yes,2,Not Graduate,Yes,High,Low,High,360,1,Rural,N
+Male,No,0,Graduate,No,Low,Zero,Low,360,0,Semiurban,N
+Male,Yes,0,Graduate,Yes,High,Zero,High,360,1,Rural,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Urban,Y
+Female,No,3+,Graduate,No,Low,High,High,180,Unknown,Urban,N
+Male,Yes,0,Not Graduate,No,Low,High,High,360,1,Rural,Y
+Male,Yes,3+,Graduate,No,High,Zero,Medium,360,1,Urban,Y
+Male,No,0,Graduate,No,Medium,High,High,360,1,Rural,Y
+Female,Yes,1,Graduate,No,High,Zero,High,360,1,Semiurban,Y
+Male,Yes,0,Not Graduate,No,Low,High,Medium,180,1,Urban,N
+Male,Yes,1,Graduate,No,Medium,Medium,High,360,1,Semiurban,Y
+Male,Yes,2,Not Graduate,No,Medium,Low,High,360,1,Rural,Y
+Male,Yes,0,Graduate,No,Medium,Medium,Low,360,1,Rural,Y
+Female,No,0,Graduate,No,Low,Zero,Low,360,1,Rural,Y
+Male,Yes,3+,Graduate,No,Medium,Zero,Low,180,1,Rural,Y
+Male,Yes,1,Graduate,No,High,Low,High,360,1,Urban,Y
+Male,Yes,2,Graduate,No,High,Zero,High,360,1,Urban,Y
+Female,No,0,Graduate,Yes,Medium,Zero,Medium,360,0,Semiurban,N
